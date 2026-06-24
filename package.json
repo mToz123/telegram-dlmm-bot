@@ -1,0 +1,29 @@
+{
+  "name": "telegram-dlmm-bot",
+  "version": "2.0.0",
+  "description": "Meteora DLMM Pool Monitor, Trading, LP Management & Sniper Bot with Meridian Integration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "setup": "node src/setup.js"
+  },
+  "keywords": ["telegram", "bot", "meteora", "dlmm", "solana", "defi", "sniper", "meridian"],
+  "author": "mToz123",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.7.2",
+    "@solana/web3.js": "^1.91.6",
+    "@solana/spl-token": "^0.4.6",
+    "@meteora-ag/dlmm": "^1.9.4",
+    "better-sqlite3": "^11.0.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "bs58": "^5.0.0",
+    "decimal.js": "^10.4.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}
